@@ -76,10 +76,33 @@ Banks and lending institutions face financial losses due to loan defaults. The o
 
 ## Dashboard Screenshots
 
-Add screenshots inside the Images folder.
+## Loan Default & Overview
 
-```text
-Images/
-├── Dashboard_Overview.png
-├── Risk_Analysis.png
-└── Credit_Score_Analysis.png
+> This dashboard presents a high-level overview of loan performance and borrower behavior.
+
+It analyzes loan amounts across different loan purposes, compares average borrower income by employment type, and highlights default rates among various employment categories.
+
+The dashboard also examines average loan amounts by age groups and visualizes yearly default trends to help identify high-risk segments and lending patterns.
+
+![image](https://github.com/Sameer0166/Loan-Default-Analysis-Dashboard/blob/main/page1.png)
+
+## Applicant Demographics & Financial Profile
+
+> This dashboard explores customer demographics and financial characteristics influencing loan distribution.
+
+It provides insights into loan amounts by credit score category, education level, age group, marital status, and mortgage or dependent information.
+
+The interactive visuals help financial institutions better understand customer profiles and evaluate borrowing patterns across different demographic segments.
+
+![image](https://github.com/Sameer0166/Loan-Default-Analysis-Dashboard/blob/main/page2.png)
+
+## Financial Risk Metrics
+
+> This dashboard analyzes key financial risk indicators using advanced Power BI measures and DAX calculations.
+
+It tracks Year-over-Year (YOY) and Year-to-Date (YTD) loan performance, evaluates default trends, and examines loan distribution across credit score categories and marital status.
+
+The decomposition analysis provides additional insights into income brackets and employment types, enabling data-driven credit risk assessment and lending decisions.
+
+![image](https://github.com/Sameer0166/Loan-Default-Analysis-Dashboard/blob/main/page3.png)
+
